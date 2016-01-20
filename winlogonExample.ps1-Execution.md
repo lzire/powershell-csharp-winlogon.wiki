@@ -1,7 +1,7 @@
 Local execution (pointless)
 
 	PS C:\> .\winlogonExample.ps1
-	VERBOSE: Loading module from path 'C:\Users\vallev1\Desktop\winlogon\winlogonModule.psm1'.
+	VERBOSE: Loading module from path 'C:\winlogonModule.psm1'.
 	VERBOSE: Exporting function 'LogInUser'.
 	VERBOSE: Exporting function 'LogOffUser'.
 	VERBOSE: Importing function 'LogInUser'.
