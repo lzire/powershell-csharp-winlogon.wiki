@@ -48,6 +48,7 @@ Remote execution :
 	SerialNumber
 	------------
 	6000c29764c75cbf4ca35b84918e51c5
+	
 	DEBUG: Logging Off (current user : CORP\Administrator)
 	DEBUG: Successfully closed the token handle : 1104
 	DEBUG: Logged Off (current user : CORP\Administrator)
