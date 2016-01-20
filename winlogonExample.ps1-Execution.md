@@ -13,6 +13,11 @@ Local execution (pointless)
 	DEBUG: Retrieved a token : 1436
 	DEBUG: Logged In (current user : domain\username)
 	True
+	
+	SerialNumber
+	------------
+	
+	CVDA4101055A1802GN
 	DEBUG: Logging Off (current user : domain\username)
 	DEBUG: Successfully closed the token handle : 1436
 	DEBUG: Logged Off (current user : domain\username)
