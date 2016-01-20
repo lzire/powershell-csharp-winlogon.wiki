@@ -53,5 +53,6 @@ Remote execution :
 	DEBUG: Logged Off (current user : CORP\Administrator)
 
 
-	[hostname]: PS C:\Users\Administrator\Documents\winlogon>
+	[hostname]: PS C:\Users\Administrator\Documents\winlogon> exit
+	PS C:\>
 	
