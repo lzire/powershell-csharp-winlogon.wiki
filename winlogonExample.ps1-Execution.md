@@ -1,5 +1,4 @@
 Configure a remote host :
-- Configure WinRM with the command below
-* winrm quickconfig
+- Create a new user
+- Configure WinRM with the command : winrm quickconfig
 - 
-TODO
